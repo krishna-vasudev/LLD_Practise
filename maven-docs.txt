@@ -1,0 +1,8 @@
+To create a new project:
+mvn archetype:generate -DinteractiveMode=false \
+  -DarchetypeGroupId=com.github.ngeor \
+  -DarchetypeArtifactId=archetype-quickstart-jdk8 \
+  -DarchetypeVersion=2.8.1 \
+  -DgroupId=com.isothermal \
+  -DartifactId=bookmyshow \
+  -Dversion=1.0-SNAPSHOT
